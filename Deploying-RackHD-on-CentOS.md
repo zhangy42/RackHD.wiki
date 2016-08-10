@@ -52,7 +52,7 @@ To stop and disable firewall, simply run following commands:
 ### 2.1 Add feature: daemon control scripts for on-* daemons
 
 Script for making on-http, on-syslog, on-dhcp-proxy, on-taskgraph and on-tftp system daemons that can use following command to control:  
-`sudo service <service-name> start/stop/restart`
+`$ sudo service <service-name> start/stop/restart`
 
 ### 2.2 Bug fix: on-dhcp-proxy cannot show correct port listening status
 on-dhcp-proxy log reports listening port 4011 when firewall is blocking this port. Need to add firewall check/port check on start up.
