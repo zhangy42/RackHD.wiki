@@ -2,8 +2,7 @@
 ### 1.1 mongo/rabbit-mq installation
 
 * RabbitMQ:
-Detailed location here.
-https://www.rabbitmq.com/install-rpm.html
+Detailed location [here](https://www.rabbitmq.com/install-rpm.html).   
 **Remark:** the package need to be installed is erlang, NOT esl-erlang.
 
 * MongoDB:
