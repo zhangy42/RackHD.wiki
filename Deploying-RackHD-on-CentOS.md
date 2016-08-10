@@ -14,11 +14,11 @@ https://docs.mongodb.com/v3.0/tutorial/install-mongodb-on-red-hat/
 Original reference is [here](http://prefetch.net/articles/iscdhcpd.html).  
 
 Need to run following command as sudo or su.  
-`$ curl http://ftp.isc.org/isc/dhcp/dhcp-4.1.0.tar.gz > dhcp-4.1.0.tar.gz
-$ tar xfvz dhcp-4.1.0.tar.gz
-$ cd dhcp-4.1.0
-$ ./configure --prefix=/usr/local
-$ make && make install`  
+`$ curl http://ftp.isc.org/isc/dhcp/dhcp-4.1.0.tar.gz > dhcp-4.1.0.tar.gz`  
+`$ tar xfvz dhcp-4.1.0.tar.gz`  
+`$ cd dhcp-4.1.0`  
+`$ ./configure --prefix=/usr/local`  
+`$ make && make install`  
 
 After installation, there should be configuration directory at following path:  
 `/etc/dhcp/`
