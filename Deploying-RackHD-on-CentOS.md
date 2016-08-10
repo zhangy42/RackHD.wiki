@@ -1,4 +1,7 @@
 ## 1. Prerequisites
+
+After CentOS 7 is installed and have a sudoer account and root account enabled. Then install following components. The installation of components is not ordered.
+
 ### 1.1 mongo/rabbit-mq installation
 
 * RabbitMQ:
@@ -43,7 +46,7 @@ Original instruction is here: http://www.liquidweb.com/kb/how-to-stop-and-disabl
 
 To stop and disable firewall, simply run following commands:  
 `$ systemctl stop firewalld`  
-`$systemctl disable firewalld`  
+`$ systemctl disable firewalld`  
 
 ### 1.5 network configuration
 
