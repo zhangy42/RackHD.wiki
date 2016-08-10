@@ -21,7 +21,7 @@ $ ./configure --prefix=/usr/local
 $ make && make install`  
 
 After installation, there should be configuration directory at following path:  
-`/etc/dhcp`
+`/etc/dhcp/`
 
 And put [configuration file](https://github.com/RackHD/RackHD/blob/master/packer/ansible/roles/isc-dhcp-server/files/dhcpd.conf) at:  
 `/etc/dhcp/dhcp.conf`
