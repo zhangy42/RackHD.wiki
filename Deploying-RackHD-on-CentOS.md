@@ -42,7 +42,7 @@ Currently there is no accurate exception list that firewall need to manage. Simp
 Original instruction is here: http://www.liquidweb.com/kb/how-to-stop-and-disable-firewalld-on-centos-7/  
 
 To stop and disable firewall, simply run following commands:  
-`$ systemctl stop firewalld`
+`$ systemctl stop firewalld`  
 `$systemctl disable firewalld`  
 
 ### 1.5 network configuration
