@@ -1,5 +1,5 @@
 ## 1. Prerequisites
-###     1.1 mongo/rabbit-mq installation
+    ### 1.1 mongo/rabbit-mq installation
 
 ###     1.2 isc-dhcp install from source
 
