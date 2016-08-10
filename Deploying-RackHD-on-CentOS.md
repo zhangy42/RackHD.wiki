@@ -13,7 +13,7 @@ https://docs.mongodb.com/v3.0/tutorial/install-mongodb-on-red-hat/
 ### 1.2 isc-dhcp install from source
 Original reference is [here](http://prefetch.net/articles/iscdhcpd.html).  
 
-Need to run following command as sudo or su.  
+First, install the isc-dhcp daemon from source code. Run following command as sudo or su.  
 `$ curl http://ftp.isc.org/isc/dhcp/dhcp-4.1.0.tar.gz > dhcp-4.1.0.tar.gz`  
 `$ tar xfvz dhcp-4.1.0.tar.gz`  
 `$ cd dhcp-4.1.0`  
@@ -23,8 +23,14 @@ Need to run following command as sudo or su.
 After installation, there should be configuration directory at following path:  
 `/etc/dhcp/`
 
-And put [configuration file](https://github.com/RackHD/RackHD/blob/master/packer/ansible/roles/isc-dhcp-server/files/dhcpd.conf) at:  
+Then, put [configuration file](https://github.com/RackHD/RackHD/blob/master/packer/ansible/roles/isc-dhcp-server/files/dhcpd.conf) at:  
 `/etc/dhcp/dhcp.conf`
+
+Then touch the lease file with:  
+`$ touch /var/db/dhcp.leases`
+
+Finally, start the service with command:  
+`$ /usr/local/sbin/dhcpd -q -lf /var/db/dhcp.leases -cf /etc/dhcpd.conf`
 
 ### 1.3 install n from script
 
