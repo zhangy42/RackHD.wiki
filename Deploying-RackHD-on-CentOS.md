@@ -33,8 +33,11 @@ Finally, start the service with command:
 `$ /usr/local/sbin/dhcpd -q -lf /var/db/dhcp.leases -cf /etc/dhcpd.conf`
 
 ### 1.3 install n from script
+Simply follow the instrcuction here at:  
+https://github.com/mklement0/n-install  
 
 ### 1.4 firewall management
+
 
 ### 1.5 network configuration
 
