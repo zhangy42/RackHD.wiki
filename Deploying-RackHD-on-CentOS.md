@@ -1,5 +1,3 @@
-
-***
 ## 1. Prerequisites
 ### 1.1 mongo/rabbit-mq installation
 
@@ -39,7 +37,13 @@ Simply follow the instrcuction here at:
 https://github.com/mklement0/n-install  
 
 ### 1.4 firewall management
+Currently there is no accurate exception list that firewall need to manage. Simply turn off and disable firewall here in CentOS.  
 
+Original instruction is here: http://www.liquidweb.com/kb/how-to-stop-and-disable-firewalld-on-centos-7/  
+
+To stop and disable firewall, simply run following commands:  
+`$ systemctl stop firewalld`
+`$systemctl disable firewalld`  
 
 ### 1.5 network configuration
 
