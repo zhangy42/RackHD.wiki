@@ -55,17 +55,12 @@ Use git to clone following list of repositories
 
 | Repository name | Git url |
 |---|---|
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|||
-|on-taskgraph||
-|on-dhcp-proxy||
-|on-http||
-|on-tftp||
-|on-syslog||
+|on-taskgraph|https://github.com/RackHD/on-taskgraph.git|
+|on-dhcp-proxy|https://github.com/RackHD/on-dhcp-proxy.git|
+|on-http|https://github.com/RackHD/on-http.git|
+|on-tftp|https://github.com/RackHD/on-tftp.git|
+|on-syslog|https://github.com/RackHD/on-syslog.git|  
+
 ### 2.2 Configure RackHD
 
 ### 2.3 Get boot image
