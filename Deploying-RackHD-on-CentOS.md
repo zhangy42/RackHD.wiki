@@ -51,7 +51,7 @@ To stop and disable firewall, simply run following commands:
 ## 2. Install and configure RackHD
 ### 2.1 Install RackHD
 * **Install with git:**  
-#### a. Use git to clone following list of repositories 
+a. Use git to clone following list of repositories 
 
 | Repository name | Git url |
 |---|---|
@@ -61,7 +61,7 @@ To stop and disable firewall, simply run following commands:
 |on-tftp|https://github.com/RackHD/on-tftp.git|
 |on-syslog|https://github.com/RackHD/on-syslog.git|  
 
-#### b. Go to each of the cloned direcotry and run following commands:
+b. Go to each of the cloned direcotry and run following commands:
 
 `$ git pull`  
 `$ npm install`
