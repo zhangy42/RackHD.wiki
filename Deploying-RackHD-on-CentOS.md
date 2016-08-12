@@ -54,13 +54,13 @@ To stop and disable firewall, simply run following commands:
   
 &nbsp;&nbsp;&nbsp;&nbsp;a. Use git to clone following list of repositories  
 
-&nbsp;&nbsp;&nbsp;&nbsp;| Repository name | Git url |
-&nbsp;&nbsp;&nbsp;&nbsp;|---|---|
-&nbsp;&nbsp;&nbsp;&nbsp;|on-taskgraph|https://github.com/RackHD/on-taskgraph.git|
-&nbsp;&nbsp;&nbsp;&nbsp;|on-dhcp-proxy|https://github.com/RackHD/on-dhcp-proxy.git|
-&nbsp;&nbsp;&nbsp;&nbsp;|on-http|https://github.com/RackHD/on-http.git|
-&nbsp;&nbsp;&nbsp;&nbsp;|on-tftp|https://github.com/RackHD/on-tftp.git|
-&nbsp;&nbsp;&nbsp;&nbsp;|on-syslog|https://github.com/RackHD/on-syslog.git|  
+| Repository name | Git url |
+|---|---|
+|on-taskgraph|https://github.com/RackHD/on-taskgraph.git|
+|on-dhcp-proxy|https://github.com/RackHD/on-dhcp-proxy.git|
+|on-http|https://github.com/RackHD/on-http.git|
+|on-tftp|https://github.com/RackHD/on-tftp.git|
+|on-syslog|https://github.com/RackHD/on-syslog.git|  
 
 &nbsp;&nbsp;&nbsp;&nbsp;b. Go to each of the cloned direcotry and run following commands:
 
