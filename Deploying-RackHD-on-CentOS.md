@@ -48,14 +48,22 @@ To stop and disable firewall, simply run following commands:
 `$ systemctl stop firewalld`  
 `$ systemctl disable firewalld`  
 
-## 2. Future work to RackHD
-### 2.1 Add feature: daemon control scripts for on-* daemons
+## 2. Install and configure RackHD
+### 2.1 Install RackHD
+
+### 2.2 Configure RackHD
+
+### 2.3 Get boot image
+
+
+## 3. Future work to RackHD
+### 3.1 Add feature: daemon control scripts for on-* daemons
 
 Script for making on-http, on-syslog, on-dhcp-proxy, on-taskgraph and on-tftp system daemons that can use following command to control:  
 `$ sudo service <service-name> start/stop/restart`
 
-### 2.2 Bug fix: on-dhcp-proxy cannot show correct port listening status
+### 3.2 Bug fix: on-dhcp-proxy cannot show correct port listening status
 on-dhcp-proxy log reports listening port 4011 when firewall is blocking this port. Need to add firewall check/port check on start up.
 
-### 2.3 Research: ethernet port exception list in firewall
+### 3.3 Research: ethernet port exception list in firewall
 As mentioned in 1.4, need a way to manage firewall on CentOS.
