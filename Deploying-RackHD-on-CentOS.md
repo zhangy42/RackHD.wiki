@@ -75,6 +75,11 @@ Down load this [file](https://github.com/RackHD/RackHD/blob/master/packer/ansibl
 
 ### 2.3 Get boot image
 
+Use `wget` to download follwing image at corresponding locations:
+* ///on-http/static/http/common:
+
+* ///on-tftp/static/tftp:
+
 
 ## 3. Future work to RackHD
 ### 3.1 Add feature: daemon control scripts for on-* daemons
