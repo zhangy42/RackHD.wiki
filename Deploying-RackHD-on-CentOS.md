@@ -69,6 +69,10 @@ To stop and disable firewall, simply run following commands:
 
 ### 2.2 Configure RackHD
 
+Down load this [file](https://github.com/RackHD/RackHD/blob/master/packer/ansible/roles/monorail/files/config.json) to  
+
+`/opt/monorail/config.json`  
+
 ### 2.3 Get boot image
 
 
