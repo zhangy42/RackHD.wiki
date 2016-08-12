@@ -50,7 +50,7 @@ To stop and disable firewall, simply run following commands:
 
 ## 2. Install and configure RackHD
 ### 2.1 Install RackHD
-* Install with git:
+* **Install with git:**  
 Use git to clone following list of repositories 
 
 | Repository name | Git url |
