@@ -75,11 +75,18 @@ Down load this [file](https://github.com/RackHD/RackHD/blob/master/packer/ansibl
 
 ### 2.3 Get boot image
 
-Use `wget` to download follwing image at corresponding locations:
-* ///on-http/static/http/common:
+Use `wget` to download follwing image at corresponding locations (URL may vary based on time):
+* ///on-http/static/http/common:  
+https://bintray.com/artifact/download/rackhd/binary/builds/base.trusty.3.13.0-32-generic.squashfs.img
+https://bintray.com/artifact/download/rackhd/binary/builds/discovery.overlay.cpio.gz
+https://bintray.com/artifact/download/rackhd/binary/builds/initrd.img-3.13.0-32-generic
+https://bintray.com/artifact/download/rackhd/binary/builds/vmlinuz-3.13.0-32-generic
 
-* ///on-tftp/static/tftp:
-
+* ///on-tftp/static/tftp:  
+https://bintray.com/artifact/download/rackhd/binary/ipxe/monorail.ipxe
+https://bintray.com/artifact/download/rackhd/binary/ipxe/monorail-efi32-snponly.efi
+https://bintray.com/artifact/download/rackhd/binary/ipxe/monorail-efi64-snponly.efi
+https://bintray.com/artifact/download/rackhd/binary/ipxe/undionly.kpxe
 
 ## 3. Future work to RackHD
 ### 3.1 Add feature: daemon control scripts for on-* daemons
