@@ -13,7 +13,9 @@ https://www.rabbitmq.com/install-rpm.html
 Follow the instruction here:   
 https://docs.mongodb.com/v3.0/tutorial/install-mongodb-on-red-hat/
 
-### 1.2 isc-dhcp install from source
+### 1.2 set-up network interfaces
+
+### 1.3 isc-dhcp install from source
 Original reference is [here](http://prefetch.net/articles/iscdhcpd.html).  
 
 First, install the isc-dhcp daemon from source code. Run following command as sudo or su.  
@@ -35,11 +37,11 @@ Then touch the lease file with:
 Finally, start the service with command:  
 `$ /usr/local/sbin/dhcpd -q -lf /var/db/dhcp.leases -cf /etc/dhcpd.conf`
 
-### 1.3 install n from script
+### 1.4 install n from script
 Simply follow the instrcuction here at:  
 https://github.com/mklement0/n-install  
 
-### 1.4 firewall management
+### 1.5 firewall management
 Currently there is no accurate exception list that firewall need to manage. Simply turn off and disable firewall here in CentOS.  
 
 Original instruction is here: http://www.liquidweb.com/kb/how-to-stop-and-disable-firewalld-on-centos-7/  
