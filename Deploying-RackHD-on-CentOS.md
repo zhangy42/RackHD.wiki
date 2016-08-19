@@ -15,6 +15,14 @@ https://docs.mongodb.com/v3.0/tutorial/install-mongodb-on-red-hat/
 
 ### 1.2 set-up network interfaces
 
+run command:  
+`nmtui`  
+and use graphical interface setup the network interfaces.  
+
+Set up one of the southbound interface as:  
+
+ip address: 172.31.128.1
+
 ### 1.3 isc-dhcp install from source
 Original reference is [here](http://prefetch.net/articles/iscdhcpd.html).  
 
