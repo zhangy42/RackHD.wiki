@@ -96,8 +96,7 @@ https://dl.bintray.com/rackhd/binary/builds/vmlinuz-3.16.0-25-generic
 https://dl.bintray.com/rackhd/binary/ipxe/monorail.ipxe
 https://dl.bintray.com/rackhd/binary/ipxe/monorail-efi32-snponly.efi
 https://dl.bintray.com/rackhd/binary/ipxe/monorail-efi64-snponly.efi
-https://dl.bintray.com/rackhd/binary/ipxe/undionly.kpxe
-
+https://dl.bintray.com/rackhd/binary/ipxe/monorail-undionly.kpxe
 ## 3. Future work to RackHD
 ### 3.1 Add feature: daemon control scripts for on-* daemons
 
