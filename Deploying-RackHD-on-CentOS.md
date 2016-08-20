@@ -87,10 +87,10 @@ Down load this [file](https://github.com/RackHD/RackHD/blob/master/packer/ansibl
 
 Use `wget` to download follwing image at corresponding locations (URL may vary based on time):
 * ///on-http/static/http/common:  
-https://bintray.com/rackhd/binary/download_file?file_path=builds%2Fbase.trusty.3.16.0-25-generic.squashfs.img  
-https://bintray.com/rackhd/binary/download_file?file_path=builds%2Fdiscovery.overlay.cpio.gz  
-https://bintray.com/rackhd/binary/download_file?file_path=builds%2Finitrd.img-3.16.0-25-generic  
-https://bintray.com/rackhd/binary/download_file?file_path=builds%2Fvmlinuz-3.16.0-25-generic  
+https://bintray.com/rackhd/binary/download_file/builds/base.trusty.3.16.0-25-generic.squashfs.img  
+https://bintray.com/rackhd/binary/download_file/builds/discovery.overlay.cpio.gz  
+https://bintray.com/rackhd/binary/download_file/builds/initrd.img-3.16.0-25-generic  
+https://bintray.com/rackhd/binary/download_file/builds/vmlinuz-3.16.0-25-generic  
 
 * ///on-tftp/static/tftp:  
 https://bintray.com/artifact/download/rackhd/binary/ipxe/monorail.ipxe
