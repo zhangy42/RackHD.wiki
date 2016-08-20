@@ -87,7 +87,7 @@ Down load this [file](https://github.com/RackHD/RackHD/blob/master/packer/ansibl
 
 Use `wget` to download follwing image at corresponding locations (URL may vary based on time):
 * ///on-http/static/http/common:  
-https://bintray.com/artifact/download/rackhd/binary/builds/base.trusty.3.13.0-32-generic.squashfs.img
+https://bintray.com/rackhd/binary/download_file?file_path=builds%2Fbase.trusty.3.16.0-25-generic.squashfs.img
 https://bintray.com/artifact/download/rackhd/binary/builds/discovery.overlay.cpio.gz
 https://bintray.com/artifact/download/rackhd/binary/builds/initrd.img-3.13.0-32-generic
 https://bintray.com/artifact/download/rackhd/binary/builds/vmlinuz-3.13.0-32-generic
