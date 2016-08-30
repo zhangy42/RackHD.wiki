@@ -27,7 +27,7 @@ ip address: 172.31.128.1
 Original reference is [here](http://prefetch.net/articles/iscdhcpd.html).  
 
 First, install the isc-dhcp daemon from source code. Run following command as sudo or su.  
-`$ curl http://ftp.isc.org/isc/dhcp/dhcp-4.3.1.tar.gz > dhcp-4.3.1.tar.gz`  
+`$ wget http://ftp.isc.org/isc/dhcp/4.3.4/dhcp-4.3.4.tar.gz`  
 `$ tar xfvz dhcp-4.3.1.tar.gz`  
 `$ cd dhcp-4.3.1`  
 `$ ./configure --prefix=/usr/local`  
