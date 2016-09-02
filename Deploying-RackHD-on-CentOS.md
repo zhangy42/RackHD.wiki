@@ -58,6 +58,11 @@ To stop and disable firewall, simply run following commands:
 `$ systemctl stop firewalld`  
 `$ systemctl disable firewalld`  
 
+### 1.6 miscellaneous requirements
+Here is the list of required components that are different depending on which version of CentOS Linux you are installing.
+* snmp  
+* ipmitool  
+
 ## 2. Install and configure RackHD
 ### 2.1 Install RackHD
 * **Install with git:**  
