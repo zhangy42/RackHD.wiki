@@ -59,7 +59,7 @@ To stop and disable firewall, simply run following commands:
 `$ systemctl disable firewalld`  
 
 ### 1.6 miscellaneous requirements
-Here is the list of required components that are different depending on which version of CentOS Linux you are installing.
+Here is the list of required components that varies depending on which version of CentOS Linux you are installing.  
 * snmp  
 * ipmitool  
 
