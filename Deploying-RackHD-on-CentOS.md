@@ -19,7 +19,7 @@ run command:
 `nmtui`  
 and use graphical interface setup the network interfaces.  
 
-Set up one of the southbound interface as:  
+Set up the southbound interface as:  
 
 ip address: 172.31.128.1
 
