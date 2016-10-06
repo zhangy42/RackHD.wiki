@@ -40,10 +40,10 @@ Then, put [configuration file](https://github.com/RackHD/RackHD/blob/master/pack
 `/etc/dhcp/dhcp.conf`
 
 Then touch the lease file with:  
-`$ touch /var/db/dhcp.leases`
+`$ touch /var/db/dhcpd.leases`
 
 Finally, start the service with command:  
-`$ /usr/local/sbin/dhcpd -q -lf /var/db/dhcp.leases -cf /etc/dhcpd.conf`
+`$ /usr/local/sbin/dhcpd -q -lf /var/db/dhcpd.leases -cf /etc/dhcpd.conf`
 
 ### 1.4 install n from script
 Simply follow the instrcuction here at:  
