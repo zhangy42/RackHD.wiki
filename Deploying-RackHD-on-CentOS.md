@@ -22,6 +22,10 @@ and use graphical interface setup the network interfaces.
 Set up the southbound interface as:  
 
 ip address: 172.31.128.1
+netmask: 255.255.255.0
+broadcast: 172.31.128.255
+gateway: 172.31.128.1
+DNS: 172.31.128.1
 
 ### 1.3 isc-dhcp install from source
 Original reference is [here](http://prefetch.net/articles/iscdhcpd.html).  
