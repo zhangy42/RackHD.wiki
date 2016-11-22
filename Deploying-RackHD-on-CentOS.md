@@ -26,6 +26,7 @@ netmask: 255.255.240.0
 broadcast: 172.31.128.255  
 gateway: 172.31.128.1  
 DNS: 172.31.128.1  
+Router: 172.31.128.254
 
 ### 1.3 isc-dhcp install from source
 Original reference is [here](http://prefetch.net/articles/iscdhcpd.html).  
