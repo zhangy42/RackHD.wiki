@@ -9,7 +9,7 @@ Detailed location here:
 https://www.rabbitmq.com/install-rpm.html   
 **Remark:** the package need to be installed is erlang, NOT esl-erlang.
 
-* MongoDB:
+* MongoDB (Not needed if you are using docker to run RackHD):
 Follow the instruction here:   
 https://docs.mongodb.com/v3.0/tutorial/install-mongodb-on-red-hat/
 
@@ -108,10 +108,18 @@ https://dl.bintray.com/rackhd/binary/ipxe/monorail-efi64-snponly.efi
 https://dl.bintray.com/rackhd/binary/ipxe/monorail-undionly.kpxe
 
 ### 2.2 Install RackHD through docker
-&nbsp;&nbsp;&nbsp;&nbsp; a. Pull docker configuration directory
-&nbsp;&nbsp;&nbsp;&nbsp; b. Install docker-compose
-&nbsp;&nbsp;&nbsp;&nbsp; c. Run docked RackHD
-&nbsp;&nbsp;&nbsp;&nbsp; d. Manage images
+&nbsp;&nbsp;&nbsp;&nbsp; a. Pull docker configuration directory  
+* Simply clone the latest version of this git repository:   
+https://github.com/RackHD/RackHD.git  
+
+* Use the basic version of docker images
+`cd /wherever/RackHD/docker`
+`mv docker-compose.yml docker-compose.yml.full`
+`ln -s docker-compose-base.yml docker-compose.yml`
+
+&nbsp;&nbsp;&nbsp;&nbsp; b. Install docker-compose  
+&nbsp;&nbsp;&nbsp;&nbsp; c. Run docked RackHD  
+&nbsp;&nbsp;&nbsp;&nbsp; d. Manage images  
 
 
 ## 3. Future work to RackHD
