@@ -94,7 +94,7 @@ Here is the list of required components that varies depending on which version o
 
 &nbsp;&nbsp;&nbsp;&nbsp;d. Get boot image
 
-&nbsp;&nbsp;&nbsp;Use `wget` to download follwing image at corresponding locations (URL may vary based on time):
+&nbsp;&nbsp;&nbsp;Use `wget` to download follwing image at corresponding locations (URL may vary based on version):
 * ///on-http/static/http/common:  
 https://dl.bintray.com/rackhd/binary/builds/base.trusty.3.16.0-25-generic.squashfs.img  
 https://dl.bintray.com/rackhd/binary/builds/discovery.overlay.cpio.gz  
