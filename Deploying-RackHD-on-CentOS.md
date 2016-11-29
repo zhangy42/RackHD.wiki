@@ -88,13 +88,13 @@ Here is the list of required components that varies depending on which version o
 
 &nbsp;&nbsp;&nbsp;&nbsp;c. Configure RackHD
 
-Download this [file](https://github.com/RackHD/RackHD/blob/master/packer/ansible/roles/monorail/files/config.json) to  
+&nbsp;&nbsp;&nbsp;Download this [file](https://github.com/RackHD/RackHD/blob/master/packer/ansible/roles/monorail/files/config.json) to  
 
 `/opt/monorail/config.json`  
 
 &nbsp;&nbsp;&nbsp;&nbsp;d. Get boot image
 
-Use `wget` to download follwing image at corresponding locations (URL may vary based on time):
+&nbsp;&nbsp;&nbsp;Use `wget` to download follwing image at corresponding locations (URL may vary based on time):
 * ///on-http/static/http/common:  
 https://dl.bintray.com/rackhd/binary/builds/base.trusty.3.16.0-25-generic.squashfs.img  
 https://dl.bintray.com/rackhd/binary/builds/discovery.overlay.cpio.gz  
@@ -128,9 +128,9 @@ https://github.com/RackHD/RackHD.git
 `$ sudo docker-compose up`
   
 &nbsp;&nbsp;&nbsp;&nbsp; d. Manage images  
-* The mounted file system (accessible from southbound) is at `/wherever/RackHD/docker/files/mount`.  
-* The configuration file is at `/wherever/RackHD/docker/monorail/config.json`.  
-* If any of the static file/folder got changed, stop the docker-compose and run  
+* The mounted file system (accessible from southbound) is at `/wherever/RackHD/docker/files/mount`  
+* The configuration file is at `/wherever/RackHD/docker/monorail/config.json`  
+* If any of these static files/folders got changed, stop the docker-compose and run following commands to restart docker services.   
 `$ docker-compose restart`  
 `$ docker-compose up`  
 
