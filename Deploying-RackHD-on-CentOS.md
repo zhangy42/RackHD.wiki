@@ -113,12 +113,18 @@ https://dl.bintray.com/rackhd/binary/ipxe/monorail-undionly.kpxe
 https://github.com/RackHD/RackHD.git  
 
 * Use the basic version of docker images
-`cd /wherever/RackHD/docker`
-`mv docker-compose.yml docker-compose.yml.full`
-`ln -s docker-compose-base.yml docker-compose.yml`
+`cd /wherever/RackHD/docker`  
+`mv docker-compose.yml docker-compose.yml.full`  
+`ln -s docker-compose-base.yml docker-compose.yml`  
 
 &nbsp;&nbsp;&nbsp;&nbsp; b. Install docker-compose  
+From this step on, all the details comes from the document [here](https://github.com/RackHD/RackHD/tree/master/docker) only highlighted the important part here.  
+
+Install and run [docker-compose](https://docs.docker.com/compose/install/) and its prerequisites provided by docker.  
+
 &nbsp;&nbsp;&nbsp;&nbsp; c. Run docked RackHD  
+
+
 &nbsp;&nbsp;&nbsp;&nbsp; d. Manage images  
 
 
