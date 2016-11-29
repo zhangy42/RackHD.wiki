@@ -69,9 +69,8 @@ Here is the list of required components that varies depending on which version o
 * ipmitool  
 
 ## 2. Install and configure RackHD
-### 2.1 Install RackHD
-* **Install with git:**  
-  
+### 2.1 Install and Run RackHD via Git
+
 &nbsp;&nbsp;&nbsp;&nbsp;a. Use git to clone following list of repositories  
 
 | Repository name | Git url |
@@ -87,13 +86,13 @@ Here is the list of required components that varies depending on which version o
 &nbsp;&nbsp;&nbsp;&nbsp;`$ git pull`  
 &nbsp;&nbsp;&nbsp;&nbsp;`$ npm install`
 
-### 2.2 Configure RackHD
+&nbsp;&nbsp;&nbsp;&nbsp;c. Configure RackHD
 
-Down load this [file](https://github.com/RackHD/RackHD/blob/master/packer/ansible/roles/monorail/files/config.json) to  
+Download this [file](https://github.com/RackHD/RackHD/blob/master/packer/ansible/roles/monorail/files/config.json) to  
 
 `/opt/monorail/config.json`  
 
-### 2.3 Get boot image
+&nbsp;&nbsp;&nbsp;&nbsp;d. Get boot image
 
 Use `wget` to download follwing image at corresponding locations (URL may vary based on time):
 * ///on-http/static/http/common:  
@@ -107,6 +106,14 @@ https://dl.bintray.com/rackhd/binary/ipxe/monorail.ipxe
 https://dl.bintray.com/rackhd/binary/ipxe/monorail-efi32-snponly.efi
 https://dl.bintray.com/rackhd/binary/ipxe/monorail-efi64-snponly.efi
 https://dl.bintray.com/rackhd/binary/ipxe/monorail-undionly.kpxe
+
+### 2.2 Install RackHD through docker
+&nbsp;&nbsp;&nbsp;&nbsp; a. Pull docker configuration directory
+&nbsp;&nbsp;&nbsp;&nbsp; b. Install docker-compose
+&nbsp;&nbsp;&nbsp;&nbsp; c. Run docked RackHD
+&nbsp;&nbsp;&nbsp;&nbsp; d. Manage images
+
+
 ## 3. Future work to RackHD
 ### 3.1 Add feature: daemon control scripts for on-* daemons
 
